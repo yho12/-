@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 재능중학교 여름방학 추천도서 50선 목록 홍보지</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Poppins:wght@600;800&family=Gowun+Dodum&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* 1. 디자인 코어 시스템 */
+        :root {
+            --primary-color: #0284c7;
+            --primary-dark: #0f172a;
+            --secondary-color: #10b981;
+            --accent-color: #f97316;
+            --bg-light: #f8fafc;
+            --border-color: #e2e8f0;
+            --text-main: #334155;
+            --text-muted: #64748b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f1f5f9;
+            font-family: 'Noto Sans KR', sans-serif;
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        /* 인쇄 용지 규격 반영 및 그림자 효과 */
+        .document-wrapper {
+            background-color: #ffffff;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 50px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+            position: relative;
+        }
+
+        /* 2. HEADER SECTION */
+        .doc-header {
+            text-align: center;
+            border-bottom: 3px double var(--primary-color);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .doc-header .badge {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 6px 18px;
+            border-radius: 100px;
+            display: inline-block;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .doc-header h1 {
+            font-size: 36px;
+            font-weight: 900;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            letter-spacing: -1.5px;
+        }
+
+        .doc-header h1 span {
+            color: var(--primary-color);
+        }
+
+        .doc-header .intro-text {
+            font-size: 16px;
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto;
+            word-break: keep-all;
+        }
+
+        /* 3. CONTROL BAR (PRINT & INTERACTIVE) */
+        .control-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--bg-light);
+            border: 1px solid var(--border-color);
+            padding: 15px 25px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+
+        .control-bar p {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        .control-bar p strong {
+            color: var(--primary-color);
+        }
+
+        .btn-print {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 14px;
+            font-weight: 700;
+            border-radius: 8px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-print:hover {
+            background-color: #0369a1;
+        }
+
+        /* 4. EVENT & CHALLENGE BOX */
+        .event-box {
+            background: linear-gradient(to right, #f0f9ff, #ecfdf5);
+            border: 1px solid #bae6fd;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 40px;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 25px;
+        }
+
+        .event-left h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .event-left h3 i {
+            color: var(--accent-color);
+        }
+
+        .event-left p {
+            font-size: 14px;
+            color: var(--text-main);
+            word-break: keep-all;
+        }
+
+        .event-right {
+            border-left: 1px dashed #cbd5e1;
+            padding-left: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .info-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .info-row i {
+            color: var(--primary-color);
+            width: 20px;
+            text-align: center;
+        }
+
+        /* 5. RECOMMENDATION LIST CATEGORIES */
+        .category-section {
+            margin-bottom: 40px;
+        }
+
+        .category-title {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 2px solid var(--primary-dark);
+            padding-bottom: 8px;
+        }
+
+        .category-title i {
+            color: var(--primary-color);
+        }
+
+        /* 6. BOOK LIST TABLE DESIGN */
+        .book-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            margin-bottom: 10px;
+        }
+
+        .book-table th {
+            background-color: var(--bg-light);
+            color: var(--primary-dark);
+            font-weight: 700;
+            font-size: 14px;
+            padding: 12px 16px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .book-table td {
+            padding: 14px 16px;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 14px;
+            vertical-align: middle;
+        }
+
+        .book-table tr:hover {
+            background-color: #f8fafc;
+        }
+
+        /* Checkbox & Interactive styles */
+        .check-col {
+            width: 50px;
+            text-align: center;
+        }
+
+        .no-col {
+            width: 50px;
+            text-align: center;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .book-info-col {
+            font-weight: 500;
+        }
+
+        .book-info-col .author-pub {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-top: 4px;
+            font-weight: 400;
+        }
+
+        .keyword-col {
+            color: var(--text-muted);
+            font-size: 13px;
+        }
+
+        .keyword-col .spotlight-tag {
+            color: #ea580c;
+            background-color: #fff7ed;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 4px;
+            font-size: 12px;
+        }
+
+        .book-checkbox {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+            accent-color: var(--primary-color);
+        }
+
+        /* 체크 완료 시 스타일 변화 */
+        tr.read-checked {
+            background-color: #f0fdf4 !important;
+            color: #94a3b8;
+        }
+        tr.read-checked .book-info-col {
+            text-decoration: line-through;
+            color: #94a3b8;
+        }
+        tr.read-checked .author-pub {
+            color: #cbd5e1;
+            text-decoration: line-through;
+        }
+        tr.read-checked .keyword-col {
+            color: #cbd5e1;
+        }
+
+        /* 7. FOOTER SECTION */
+        .doc-footer {
+            margin-top: 50px;
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        /* 8. PRINT CSS OPTIMIZATION */
+        @media print {
+            body {
+                background-color: #ffffff;
+                padding: 0;
+            }
+
+            .document-wrapper {
+                box-shadow: none;
+                padding: 0;
+                max-width: 100%;
+            }
+
+            .control-bar {
+                display: none; /* 출력 시 인쇄 버튼 숨김 */
+            }
+
+            .event-box {
+                background: #ffffff;
+                border: 1px solid #cbd5e1;
+            }
+
+            .book-checkbox {
+                border: 1px solid #000;
+                background-color: #fff;
+                appearance: none;
+                -webkit-appearance: none;
+                width: 14px;
+                height: 14px;
+                display: inline-block;
+                border-radius: 2px;
+                position: relative;
+            }
+
+            /* 출력 시 페이지 브레이크 조절 */
+            .category-section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="document-wrapper">
+    <!-- 문서 상단 타이틀 -->
+    <div class="doc-header">
+        <span class="badge"><i class="fa-solid fa-square-poll-vertical"></i> 2026 여름방학 독서 캠페인</span>
+        <h1>뜨거운 여름, 책으로 <span>쿨패스!</span></h1>
+        <p class="intro-text">
+            우리의 여름방학을 더욱 특별하고 흥미진진하게 만들어 줄 재능중학교 솔솦 책마을도서관 추천도서 50선 목록입니다. 마음에 드는 책을 찾아 시원한 지적 모험을 떠나보세요!
+        </p>
+    </div>
+
+    <!-- 기능 제어 바 (화면에서만 보임, 인쇄 시 숨겨짐) -->
+    <div class="control-bar">
+        <p>💡 디지털 기기에서 읽은 도서를 <strong style="color:var(--secondary-color);">체크박스</strong>로 직접 기록해 보세요! 자동 저장됩니다.</p>
+        <button class="btn-print" onclick="window.print()">
+            <i class="fa-solid fa-print"></i> 인쇄 및 PDF 저장
+        </button>
+    </div>
+
+    <!-- 이벤트 및 이용안내 통합 박스 -->
+    <div class="event-box">
+        <div class="event-left">
+            <h3><i class="fa-solid fa-gift"></i> 재능중학교 독서 챌린지 혜택</h3>
+            <p style="margin-bottom: 8px; font-size: 13px;">
+                <strong>참여 방법:</strong> 대출 시 배부되는 독서쿠폰 적립 ➡️ 도서관 독서 후 사탕 제공 ➡️ 개학 날 쿠폰을 많이 모은 학생에게 소정의 상품 증정
+            </p>
+            <p style="font-size: 13px; color: var(--text-muted);">※ 도서관 게시판에 완독한 체크 리스트를 인증해도 우수 도서부원 특별 상품을 증정합니다.</p>
+        </div>
+        <div class="event-right">
+            <div class="info-row">
+                <i class="fa-solid fa-clock"></i>
+                <span>방학 중 평일 08:30 - 16:30 개관</span>
+            </div>
+            <div class="info-row">
+                <i class="fa-solid fa-book-open"></i>
+                <span>방학 대출: 1인당 최대 2권</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 카테고리 1 -->
+    <div class="category-section">
+        <h2 class="category-title">
+            <i class="fa-solid fa-ghost"></i> 1. 몰입감 최고! 소설 & 미스터리
+        </h2>
+        <table class="book-table">
+            <thead>
+                <tr>
+                    <th class="check-col">체크</th>
+                    <th class="no-col">번호</th>
+                    <th>도서명 / 저자 / 출판사</th>
+                    <th>핵심 해시태그 및 추천 사유</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="1"></td>
+                    <td class="no-col">1</td>
+                    <td class="book-info-col">
+                        아몬드
+                        <div class="author-pub">손원평 / 창비</div>
+                    </td>
+                    <td class="keyword-col">#감정표현불능증 #소년의성장 #흡입력최고</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="2"></td>
+                    <td class="no-col">2</td>
+                    <td class="book-info-col">
+                        위저드 베이커리
+                        <div class="author-pub">구병모 / 창비</div>
+                    </td>
+                    <td class="keyword-col">#미스터리판타지 #기묘한빵집 #몰입감원탑</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="3"></td>
+                    <td class="no-col">3</td>
+                    <td class="book-info-col">
+                        죽이고 싶은 아이
+                        <div class="author-pub">이꽃님 / 우리학교</div>
+                    </td>
+                    <td class="keyword-col">#교실내미스터리 #진실공방 #가짜뉴스</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="4"></td>
+                    <td class="no-col">4</td>
+                    <td class="book-info-col">
+                        비스킷
+                        <div class="author-pub">김선미 / 위즈덤하우스</div>
+                    </td>
+                    <td class="keyword-col">#보이지않는사람들 #청소년스릴러 #연대와성장</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="5"></td>
+                    <td class="no-col">5</td>
+                    <td class="book-info-col">
+                        시간을 파는 상점
+                        <div class="author-pub">김선영 / 자음과모음</div>
+                    </td>
+                    <td class="keyword-col">#시간의뢰 #흥미진진한설정 #청소년베스트셀러</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="6"></td>
+                    <td class="no-col">6</td>
+                    <td class="book-info-col">
+                        구미호 식당
+                        <div class="author-pub">박현숙 / 특별한서재</div>
+                    </td>
+                    <td class="keyword-col">#이승에서의일주일 #시간의소중함 #판타지성장</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="7"></td>
+                    <td class="no-col">7</td>
+                    <td class="book-info-col">
+                        페인트
+                        <div class="author-pub">이희영 / 창비</div>
+                    </td>
+                    <td class="keyword-col">#NC센터 #부모면접 #신선한SF적상상력</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="8"></td>
+                    <td class="no-col">8</td>
+                    <td class="book-info-col">
+                        다이브
+                        <div class="author-pub">단요 / 창비</div>
+                    </td>
+                    <td class="keyword-col">#침수된서울 #디스토피아SF #모험과생존</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="9"></td>
+                    <td class="no-col">9</td>
+                    <td class="book-info-col">
+                        기억 전달자
+                        <div class="author-pub">로이스 로리 / 비룡소</div>
+                    </td>
+                    <td class="keyword-col">#SF뉴베리상 #통제사회 #인간의존엄성</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="10"></td>
+                    <td class="no-col">10</td>
+                    <td class="book-info-col">
+                        지구 끝의 온실
+                        <div class="author-pub">김초엽 / 자이언트북스</div>
+                    </td>
+                    <td class="keyword-col">#한국SF #디스토피아 속 따뜻함 #스토리텔링</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 카테고리 2 -->
+    <div class="category-section">
+        <h2 class="category-title">
+            <i class="fa-solid fa-medal"></i> 2. 땀과 열정! 스포츠 & 성장·모험
+        </h2>
+        <table class="book-table">
+            <thead>
+                <tr>
+                    <th class="check-col">체크</th>
+                    <th class="no-col">번호</th>
+                    <th>도서명 / 저자 / 출판사</th>
+                    <th>핵심 해시태그 및 추천 사유</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="11"></td>
+                    <td class="no-col">11</td>
+                    <td class="book-info-col">
+                        일만 번의 다이빙
+                        <div class="author-pub">이송현 / 다산책방</div>
+                    </td>
+                    <td class="keyword-col">#다이빙선수 #치열한경쟁 #청춘의땀방울</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="12"></td>
+                    <td class="no-col">12</td>
+                    <td class="book-info-col">
+                        달리기의 맛
+                        <div class="author-pub">누카가 미오 / 미디어창비</div>
+                    </td>
+                    <td class="keyword-col">#이어달리기 #역전경주 #동료애와연대</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="13"></td>
+                    <td class="no-col">13</td>
+                    <td class="book-info-col">
+                        스피릿 베어의 기적
+                        <div class="author-pub">벤 마이켈슨 / 비룡소</div>
+                    </td>
+                    <td class="keyword-col">#분노조절장애 #무인도생존 #치유와용서</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="14"></td>
+                    <td class="no-col">14</td>
+                    <td class="book-info-col">
+                        식팩
+                        <div class="author-pub">이재문 / 궁리</div>
+                    </td>
+                    <td class="keyword-col">#복근만들기 #유쾌한성장기 #남학생취향저격</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="15"></td>
+                    <td class="no-col">15</td>
+                    <td class="book-info-col">
+                        완득이
+                        <div class="author-pub">김려령 / 창비</div>
+                    </td>
+                    <td class="keyword-col">#킥복싱 #세상밖으로 #거칠지만따뜻한소년</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="16"></td>
+                    <td class="no-col">16</td>
+                    <td class="book-info-col">
+                        하이킹 걸즈
+                        <div class="author-pub">김혜정 / 비룡소</div>
+                    </td>
+                    <td class="keyword-col">#도보국토대장정 #비행청소년 #홀로서기</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="17"></td>
+                    <td class="no-col">17</td>
+                    <td class="book-info-col">
+                        호밀밭의 파수꾼
+                        <div class="author-pub">J.D. 샐린저 / 민음사</div>
+                    </td>
+                    <td class="keyword-col">#사춘기방황 #질풍노도 #영원한고전</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="18"></td>
+                    <td class="no-col">18</td>
+                    <td class="book-info-col">
+                        돼지가 한 마리도 죽지 않던 날
+                        <div class="author-pub">로버트 뉴턴 펙 / 사계절</div>
+                    </td>
+                    <td class="keyword-col">#시골소년 #아버지의사랑 #묵직한감동</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="19"></td>
+                    <td class="no-col">19</td>
+                    <td class="book-info-col">
+                        스프린터: 언더독의 역습
+                        <div class="author-pub">정명섭 / 우리학교</div>
+                    </td>
+                    <td class="keyword-col">#단거리육상 #트랙위의경쟁 #짜릿한역전극</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="20"></td>
+                    <td class="no-col">20</td>
+                    <td class="book-info-col">
+                        원더
+                        <div class="author-pub">R. J. 팔라시오 / 책과콩나무</div>
+                    </td>
+                    <td class="keyword-col">#안면기형소년 #학교적응기 #아름다운모험</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 카테고리 3 -->
+    <div class="category-section">
+        <h2 class="category-title">
+            <i class="fa-solid fa-microchip"></i> 3. 세상을 움직이는 힘! 과학 & IT·인공지능
+        </h2>
+        <table class="book-table">
+            <thead>
+                <tr>
+                    <th class="check-col">체크</th>
+                    <th class="no-col">번호</th>
+                    <th>도서명 / 저자 / 출판사</th>
+                    <th>핵심 해시태그 및 추천 사유</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="21"></td>
+                    <td class="no-col">21</td>
+                    <td class="book-info-col">
+                        재미있어서 밤새 읽는 화학 이야기
+                        <div class="author-pub">사마키 다케오 / 더숲</div>
+                    </td>
+                    <td class="keyword-col">#일상속화학 #호기심해결 #과학입문</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="22"></td>
+                    <td class="no-col">22</td>
+                    <td class="book-info-col">
+                        십 대가 알아야 할 인공지능과 4차 산업혁명의 미래
+                        <div class="author-pub">전승민 / 팜파스</div>
+                    </td>
+                    <td class="keyword-col">#AI시대 #미래직업 #필수상식가이드</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="23"></td>
+                    <td class="no-col">23</td>
+                    <td class="book-info-col">
+                        비전공자도 이해할 수 있는 챗GPT
+                        <div class="author-pub">박상길 / 시원스쿨닷컴</div>
+                    </td>
+                    <td class="keyword-col">#생성형AI #쉽고직관적인원리 #IT트렌드</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="24"></td>
+                    <td class="no-col">24</td>
+                    <td class="book-info-col">
+                        재미있어서 밤새 읽는 물리 이야기
+                        <div class="author-pub">사마키 다케오 / 더숲</div>
+                    </td>
+                    <td class="keyword-col">#공식없는물리 #현상의이해 #과학호기심</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="25"></td>
+                    <td class="no-col">25</td>
+                    <td class="book-info-col">
+                        생명이 있는 것은 다 아름답다
+                        <div class="author-pub">최재천 / 효형출판</div>
+                    </td>
+                    <td class="keyword-col">#동물생태학 #자연과인간 #생명의가치</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="26"></td>
+                    <td class="no-col">26</td>
+                    <td class="book-info-col">
+                        노빈슨의 위험한 기생충 연구소
+                        <div class="author-pub">서민 / 뜨인돌</div>
+                    </td>
+                    <td class="keyword-col">#징그럽고신기한 #기생충의세계 #남학생취향</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="27"></td>
+                    <td class="no-col">27</td>
+                    <td class="book-info-col">
+                        십 대, 미래를 과학하라!
+                        <div class="author-pub">정재승 외 / 꿈결</div>
+                    </td>
+                    <td class="keyword-col">#뇌과학부터우주까지 #지적자극 #과학강연</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="28"></td>
+                    <td class="no-col">28</td>
+                    <td class="book-info-col">
+                        청소의 과학
+                        <div class="author-pub">송현수 / 미드</div>
+                    </td>
+                    <td class="keyword-col">#먼지와때의물리학 #일상속과학 #쉬운이해</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="29"></td>
+                    <td class="no-col">29</td>
+                    <td class="book-info-col">
+                        양자역학의 결정적 순간들
+                        <div class="author-pub">박인규 / 하이든북스</div>
+                    </td>
+                    <td class="keyword-col">#현대물리학 #결정적순간 #청소년눈높이</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="30"></td>
+                    <td class="no-col">30</td>
+                    <td class="book-info-col">
+                        하리하라의 생물학 카페
+                        <div class="author-pub">이은희 / 궁리</div>
+                    </td>
+                    <td class="keyword-col">#신화와생물학 #지루할틈없는 #생물학입문</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 카테고리 4 -->
+    <div class="category-section">
+        <h2 class="category-title">
+            <i class="fa-solid fa-earth-asia"></i> 4. 이야기로 배우는 역사 & 지리·세계사
+        </h2>
+        <table class="book-table">
+            <thead>
+                <tr>
+                    <th class="check-col">체크</th>
+                    <th class="no-col">번호</th>
+                    <th>도서명 / 저자 / 출판사</th>
+                    <th>핵심 해시태그 및 추천 사유</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="31"></td>
+                    <td class="no-col">31</td>
+                    <td class="book-info-col">
+                        식탁 위의 세계사
+                        <div class="author-pub">이영숙 / 창비</div>
+                    </td>
+                    <td class="keyword-col">#감자와소금 #음식으로보는세계사 #흥미진진</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="32"></td>
+                    <td class="no-col">32</td>
+                    <td class="book-info-col">
+                        쏭내관의 재미있는 궁궐 기행
+                        <div class="author-pub">송용진 / 지식프레임</div>
+                    </td>
+                    <td class="keyword-col">#조선역사 #궁궐의비밀 #스토리텔링역사</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="33"></td>
+                    <td class="no-col">33</td>
+                    <td class="book-info-col">
+                        동물의 눈으로 본 인류의 역사
+                        <div class="author-pub">야우켜 아크벨트 / 책세상어린이</div>
+                    </td>
+                    <td class="keyword-col">#동물의시선 #독특한역사관 #새로운관점</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="34"></td>
+                    <td class="no-col">34</td>
+                    <td class="book-info-col">
+                        세계 독립의 역사
+                        <div class="author-pub">알파고 시나씨 / 한빛비즈</div>
+                    </td>
+                    <td class="keyword-col">#독립기념일 #치열한세계사 #글로벌상식</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="35"></td>
+                    <td class="no-col">35</td>
+                    <td class="book-info-col">
+                        역사 저널 그날: 후삼국~조선 시대 편
+                        <div class="author-pub">KBS 제작팀 / 민음사</div>
+                    </td>
+                    <td class="keyword-col">#라이벌구도 #사건중심 #방송처럼재미있는</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="36"></td>
+                    <td class="no-col">36</td>
+                    <td class="book-info-col">
+                        동에 번쩍 서에 번쩍 세계지리 이야기
+                        <div class="author-pub">조지욱 / 사계절</div>
+                    </td>
+                    <td class="keyword-col">#만만한지리 #지구촌곳곳 #공간의역사</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="37"></td>
+                    <td class="no-col">37</td>
+                    <td class="book-info-col">
+                        지도로 보는 인류 진화사
+                        <div class="author-pub">마르타 유스토스 / 한울림어린이</div>
+                    </td>
+                    <td class="keyword-col">#인류의이동 #직관적인그림 #진화사요약</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="38"></td>
+                    <td class="no-col">38</td>
+                    <td class="book-info-col">
+                        딱 한마디 한국사
+                        <div class="author-pub">이보림 / 북멘토</div>
+                    </td>
+                    <td class="keyword-col">#결정적명대사 #말 한마디로보는역사 #한국사</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="39"></td>
+                    <td class="no-col">39</td>
+                    <td class="book-info-col">
+                        세계사를 바꾼 10가지 약
+                        <div class="author-pub">사토 겐타로 / 서가명강(21세기북스)</div>
+                    </td>
+                    <td class="keyword-col">#질병과약 #역사의비화 #신기하고잔혹한</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="40"></td>
+                    <td class="no-col">40</td>
+                    <td class="book-info-col">
+                        지구촌 패권 경쟁과 청소년 정치
+                        <div class="author-pub">오승현 / 팜파스</div>
+                    </td>
+                    <td class="keyword-col">#국제정세 #뉴스이해하기 #청소년시사</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 카테고리 5 -->
+    <div class="category-section" style="margin-bottom: 0;">
+        <h2 class="category-title">
+            <i class="fa-solid fa-heart-pulse"></i> 5. 단단한 나를 만드는 인문 & 관계·진로
+        </h2>
+        <table class="book-table">
+            <thead>
+                <tr>
+                    <th class="check-col">체크</th>
+                    <th class="no-col">번호</th>
+                    <th>도서명 / 저자 / 출판사</th>
+                    <th>핵심 해시태그 및 추천 사유</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="41"></td>
+                    <td class="no-col">41</td>
+                    <td class="book-info-col">
+                        10대에게 권하는 인문학
+                        <div class="author-pub">연세대 연구원 / 글담출판</div>
+                    </td>
+                    <td class="keyword-col">#자아찾기 #인문학적사고 #사춘기성장</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="42"></td>
+                    <td class="no-col">42</td>
+                    <td class="book-info-col">
+                        대체 왜 자꾸 꿈을 물어요?
+                        <div class="author-pub">오승현 / 북멘토</div>
+                    </td>
+                    <td class="keyword-col">#진로압박 #현실적인위로 #꿈에대한질문</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="43"></td>
+                    <td class="no-col">43</td>
+                    <td class="book-info-col">
+                        사춘기를 위한 말하기 수업
+                        <div class="author-pub">권희린 / 카시오페아</div>
+                    </td>
+                    <td class="keyword-col">#친구부모소통 #실전말하기 #관계갈등해결</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="44"></td>
+                    <td class="no-col">44</td>
+                    <td class="book-info-col">
+                        나는 나를 돌봅니다
+                        <div class="author-pub">박진영 / 우리학교</div>
+                    </td>
+                    <td class="keyword-col">#감정조절 #자존감지키기 #사춘기멘탈관리</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="45"></td>
+                    <td class="no-col">45</td>
+                    <td class="book-info-col">
+                        철학자는 NO라고 말한다
+                        <div class="author-pub">키아라 파스토리니 / 휴머니스트</div>
+                    </td>
+                    <td class="keyword-col">#당연한것에질문하기 #청소년철학 #논리력</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="46"></td>
+                    <td class="no-col">46</td>
+                    <td class="book-info-col">
+                        백설공주는 왜 자꾸 문을 열어줄까
+                        <div class="author-pub">박현희 / 뜨인돌</div>
+                    </td>
+                    <td class="keyword-col">#동화속사회학 #비판적시선 #일상을다르게보기</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="47"></td>
+                    <td class="no-col">47</td>
+                    <td class="book-info-col">
+                        돈이 많으면 행복할까?
+                        <div class="author-pub">김경민 / 초록개구리</div>
+                    </td>
+                    <td class="keyword-col">#경제관념 #돈의인문학 #올바른소비</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="48"></td>
+                    <td class="no-col">48</td>
+                    <td class="book-info-col">
+                        준비가 알차면 직업이 즐겁다
+                        <div class="author-pub">탁석산 / 창비</div>
+                    </td>
+                    <td class="keyword-col">#직업의본질 #진로가이드 #막연함깨기</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="49"></td>
+                    <td class="no-col">49</td>
+                    <td class="book-info-col">
+                        친구가 상처 줄 때 똑똑하게 나를 지키는 법
+                        <div class="author-pub">이현아 / 출판사 수작</div>
+                    </td>
+                    <td class="keyword-col">#관계속기싸움 #현명한대처 #내면의무기</td>
+                </tr>
+                <tr>
+                    <td class="check-col"><input type="checkbox" class="book-checkbox" data-index="50"></td>
+                    <td class="no-col">50</td>
+                    <td class="book-info-col">
+                        6교시 인성 영역
+                        <div class="author-pub">김송은 / 사계절</div>
+                    </td>
+                    <td class="keyword-col">
+                        <span class="spotlight-tag"><i class="fa-solid fa-star"></i> 사서 강력추천</span><br>
+                        진짜 공부의 의미, 입시 풍자, 기상천외한 상상력을 담은 청소년 심리 소설
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 푸터 -->
+    <div class="doc-footer">
+        <p>© 2026 재능중학교 솔숲 책마을도서관. All rights reserved. | 문의: 학교도서관(032-627-6988) </p>
+    </div>
+</div>
+
+<script>
+    // 로컬스토리지 키 설정
+    const STORAGE_KEY = 'namjung_library_2026_summer';
+
+    // 저장된 체크박스 상태 복원하는 함수
+    function loadSavedState() {
+        const savedData = localStorage.getItem(STORAGE_KEY);
+        if (savedData) {
+            const checkedIndexes = JSON.parse(savedData);
+            document.querySelectorAll('.book-checkbox').forEach(checkbox => {
+                const idx = checkbox.getAttribute('data-index');
+                if (checkedIndexes.includes(idx)) {
+                    checkbox.checked = true;
+                    checkbox.closest('tr').classList.add('read-checked');
+                }
+            });
+        }
+    }
+
+    // 체크박스 상태가 바뀔 때마다 저장하는 함수
+    function saveState() {
+        const checkedIndexes = [];
+        document.querySelectorAll('.book-checkbox').forEach(checkbox => {
+            if (checkbox.checked) {
+                checkedIndexes.push(checkbox.getAttribute('data-index'));
+            }
+        });
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedIndexes));
+    }
+
+    // 이벤트 바인딩 및 초기화
+    document.addEventListener('DOMContentLoaded', () => {
+        // 기존 상태 불러오기
+        loadSavedState();
+
+        // 모든 체크박스에 변경 이벤트 리스너 부착
+        document.querySelectorAll('.book-checkbox').forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                const row = this.closest('tr');
+                if (this.checked) {
+                    row.classList.add('read-checked');
+                } else {
+                    row.classList.remove('read-checked');
+                }
+                // 실시간 저장 수행
+                saveState();
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
